@@ -1,0 +1,12 @@
+export { defaultConfig, MAX_LOCKS, WINDOW_LABELS, WINDOW_ORDER, sanitizeWindow } from "./model/config";
+export { solveCorridor, inspect, spansOf } from "./model/solve";
+export type { Objective } from "./model/solve";
+export { assignSlots } from "./model/assign";
+export { buildings, wallBoxes, obstacleBoxes, pointClearance, distance } from "./model/geometry";
+export { positionAt, segmentNameAt, segmentIndexAt, SEGMENT_NAMES } from "./lib/route";
+export { collectConflicts } from "./lib/risk";
+export { CorridorCanvas } from "./ui/CorridorCanvas";
+export { CorridorPanel } from "./ui/CorridorPanel";
+export { LockPanel } from "./ui/LockPanel";
+export { RouteTable } from "./ui/RouteTable";
+export { Timeline } from "./ui/Timeline";
